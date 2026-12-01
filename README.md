@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.1/AutoSMM-Lite-Setup-1.3.1-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.1/AutoSMM-Lite-1.3.1-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.1/AutoSMM-Lite-1.3.1-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.2/AutoSMM-Lite-Setup-1.3.2-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.2/AutoSMM-Lite-1.3.2-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.2/AutoSMM-Lite-1.3.2-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -60,6 +60,23 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.3.2: Better drafts and a roomier layout
+
+- Outreach emails, replies, follow-ups and LinkedIn comment replies are now written to a stricter brief, with guidance for common situations such as price questions, fairness questions and polite no's.
+- Replies, follow-ups and first emails are now tailored to who you are writing to, using their name, organization, your contact notes, the email domain and earlier conversations, without guessing facts about them.
+- Every Outreach draft now gets an editor pass that fixes unsupported claims, filler and extra asks, and anything left over shows up as a Check before sending note.
+- Post drafts now warn about risky wording (promises about scoring, bias or hiring outcomes) and about hype or filler phrases.
+- The main page now uses the full window width instead of a narrow left column, and 90% is the new default interface size.
+- Settings now opens in a window over the page.
+- Small animations for hovering, pressing buttons, choosing options, selecting drafts and opening windows, plus a soft glowing highlight that glides to the tab you are on in both the main switch and Outreach.
+- One Settings button for the whole app. Its window has App and AI, and Outreach (mailbox, passcode, follow-up rules) side by side.
+- The header now shows the AI model and whether a mailbox is connected, and both open Settings when clicked.
+- The update notice shows in both Social posts and Outreach, and the first page greets you by time of day.
+- The step list no longer shows Platform as done when Strategy is not.
+- One AI model and key for the whole app, set once in Settings and used by both Social posts and Outreach.
+- Settings has three tabs: App and AI, Mailbox and Outreach. The mailbox shows in the header for both sections.
+- Runs as a web app too: `npm run web` starts everything on your own computer, with the same features as the desktop app.
+
 ### 1.3.1: License and a Version section in Settings
 
 - AutoSMM Lite is now under its own proprietary license, built for TheInterviews.ai. The MIT license is gone, and the footer links to the new license.
@@ -71,12 +88,6 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - The first time you open Outreach you can set a passcode or continue without one.
 - Outreach Settings has a new Passcode card: change your passcode, turn it off, or turn it on later.
 - Sign out only shows when a passcode is set.
-
-### 1.2.3: Roomier layout and a colorful Outreach
-
-- The app now uses the full width of your window instead of a centered column, on a big screen as well as a small one.
-- Outreach has a new look: colored section tabs, softer cards, clearer spacing and gradient buttons that match the rest of the app.
-- The footer now links to GitHub only.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
