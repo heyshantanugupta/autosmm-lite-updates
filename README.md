@@ -38,6 +38,16 @@ The apps are not code signed yet, so the first launch shows a warning.
 - **Windows:** choose "More info", then "Run anyway".
 - **Mac:** open System Settings > Privacy & Security and click "Open Anyway". Or run `xattr -cr "/Applications/AutoSMM Lite.app"` in Terminal once.
 
+## AutoSMM Outreach (mailbox tool)
+
+A second download for the admin: it tracks the company Google mailbox, shows who needs a reply, and drafts replies, first emails and follow-ups. It runs only on your own computer at `localhost`, needs a passcode, and nothing sends without your approval unless you turn on automatic follow-ups. It comes with its own copy of Node, so there is nothing to install.
+
+- [Windows (zip)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Outreach-1.1.0-windows-x64.zip)
+- [Mac, Apple chip (zip)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Outreach-1.1.0-mac-arm64.zip)
+- [Mac, Intel chip (zip)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Outreach-1.1.0-mac-x64.zip)
+
+Unzip, then double-click `Start AutoSMM Outreach.bat` (Windows) or right-click `Start AutoSMM Outreach.command` and choose Open (Mac). The zip includes a setup guide for the one-time Google connection.
+
 ## What it does
 
 - **Builds the strategy:** positioning, audiences, content themes, which platforms to use, a weekly rhythm and what to measure.
