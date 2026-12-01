@@ -2,7 +2,7 @@
 
 Outreach is a section inside AutoSMM Lite (the **Outreach** button at the top of the app). It reads and sends mail from the company Google mailbox, drafts emails with your AI key, and tracks follow-ups. It runs only on your own computer. Nothing is uploaded anywhere except to Google and your AI provider.
 
-You do not install anything extra. Open AutoSMM Lite, choose **Outreach**, and choose a passcode the first time. The passcode protects the mailbox on this computer. There is no reset, so keep it safe.
+You do not install anything extra. Open AutoSMM Lite, choose **Outreach**, and decide the first time whether to protect it with a passcode. If you set one, it keeps other people on this computer out of the mailbox. There is no reset, so keep it safe. You can change it, turn it on or turn it off any time in Outreach Settings.
 
 ## 1. Create the Google connection (once, about 10 minutes)
 
@@ -37,6 +37,6 @@ Everything is saved in the folder `AutoSMM-Outreach-Data` in your user folder, o
 
 ## Safety notes
 
-- Outreach listens only on this computer and needs the passcode.
+- Outreach listens only on this computer, and asks for the passcode if you set one.
 - Mailbox access and the AI key are stored on this computer only. Treat the data folder like a password file.
 - Do not share the data folder or the passcode.
