@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Lite-Setup-1.1.0-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Lite-1.1.0-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Lite-1.1.0-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.1/AutoSMM-Lite-Setup-1.1.1-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.1/AutoSMM-Lite-1.1.1-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.1/AutoSMM-Lite-1.1.1-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -60,6 +60,12 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.1.1: A LinkedIn tab in Outreach
+
+- New LinkedIn tab in Outreach. It turns LinkedIn's notification emails into a list of comments, replies, mentions and reactions on the company page.
+- Write three reply options for any comment, open it on LinkedIn in one click, and mark it replied so nothing is missed.
+- Likes and reactions have their own list. Pasting a comment that did not arrive by email still works.
+
 ### 1.1.0: Outreach: mailbox, email drafts and follow-ups
 
 - New Outreach section at the top of the app, next to Social posts. It tracks the company Google mailbox, shows who needs a reply, and drafts replies, first emails and follow-ups for you to approve.
@@ -70,15 +76,6 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ### 1.0.3: A new logo
 
 - New logo: a post card with a green dot, in black, white and TheInterviews green.
-
-### 1.0.2: Sharper posts, on-brand images and a What's new window
-
-- New logo: six bold rays in black, white and TheInterviews green.
-- Strategies and drafts are written to a company standard: candidates and hiring teams are kept separate, and posts never imply a score predicts job performance.
-- Image prompts are now clear, step-by-step instructions for Gemini or ChatGPT, using the TheInterviews navy, blue and green palette and the right shape and safe areas for each platform.
-- What's new: a button in the footer shows what changed in each release, and it opens by itself once after you update.
-- Interface size: choose 80% to 125% in Settings to fit more on screen or read more easily.
-- Light and dark mode: a sun and moon button in the header switches between them.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
