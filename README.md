@@ -38,16 +38,6 @@ The apps are not code signed yet, so the first launch shows a warning.
 - **Windows:** choose "More info", then "Run anyway".
 - **Mac:** open System Settings > Privacy & Security and click "Open Anyway". Or run `xattr -cr "/Applications/AutoSMM Lite.app"` in Terminal once.
 
-## AutoSMM Outreach (mailbox tool)
-
-A second download for the admin: it tracks the company Google mailbox, shows who needs a reply, and drafts replies, first emails and follow-ups. It runs only on your own computer at `localhost`, needs a passcode, and nothing sends without your approval unless you turn on automatic follow-ups. It comes with its own copy of Node, so there is nothing to install.
-
-- [Windows (zip)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Outreach-1.1.0-windows-x64.zip)
-- [Mac, Apple chip (zip)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Outreach-1.1.0-mac-arm64.zip)
-- [Mac, Intel chip (zip)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.0/AutoSMM-Outreach-1.1.0-mac-x64.zip)
-
-Unzip, then double-click `Start AutoSMM Outreach.bat` (Windows) or right-click `Start AutoSMM Outreach.command` and choose Open (Mac). The zip includes a setup guide for the one-time Google connection.
-
 ## What it does
 
 - **Builds the strategy:** positioning, audiences, content themes, which platforms to use, a weekly rhythm and what to measure.
@@ -56,6 +46,7 @@ Unzip, then double-click `Start AutoSMM Outreach.bat` (Windows) or right-click `
 - **Creates images:** gives you a clear, ready-to-paste prompt for Gemini or ChatGPT, in the TheInterviews colors and the right shape for each platform.
 - **Gets you posting:** copies the post and opens the platform. Adds tracked links so you can see what brings people in.
 - **Exports the plan:** download the strategy as PDF or Word.
+- **Outreach (new):** an Outreach section inside the app for the company Google mailbox. It shows who needs a reply, drafts replies, first emails and follow-ups, and suggests replies to LinkedIn comments. Nothing sends without your approval unless you turn on automatic follow-ups. It has its own passcode and runs only on your computer. [Setup guide](OUTREACH-SETUP.md)
 - **Shows what changed:** a "What's new" button in the app footer lists the changes in each version, and opens once after you update.
 
 ## How to use it
@@ -69,6 +60,13 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.1.0: Outreach: mailbox, email drafts and follow-ups
+
+- New Outreach section at the top of the app, next to Social posts. It tracks the company Google mailbox, shows who needs a reply, and drafts replies, first emails and follow-ups for you to approve.
+- Follow-ups can wait for your approval or send automatically within limits you set. A reply from them stops the chain.
+- Paste a LinkedIn comment and get three reply options. LinkedIn comment notifications show up under their own filter.
+- Outreach is protected by its own passcode and runs only on your computer.
+
 ### 1.0.3: A new logo
 
 - New logo: a post card with a green dot, in black, white and TheInterviews green.
@@ -81,13 +79,6 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - What's new: a button in the footer shows what changed in each release, and it opens by itself once after you update.
 - Interface size: choose 80% to 125% in Settings to fit more on screen or read more easily.
 - Light and dark mode: a sun and moon button in the header switches between them.
-
-### 1.0.1: AutoSMM Lite, designed for TheInterviews
-
-- The app is now called AutoSMM Lite and uses the TheInterviews colors.
-- The version number is shown in the footer.
-- The app tells you when a newer version is available. It only tells you, and never installs anything.
-- Installers are published on the public downloads page.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
