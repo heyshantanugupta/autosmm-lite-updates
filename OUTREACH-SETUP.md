@@ -27,7 +27,7 @@ In Outreach Settings, choose a provider, paste your API key, and save. Check the
 - **New email:** write a first email to someone new. Choose whether to follow up if they do not reply.
 - **Queue:** edit a draft, then Send now. Nothing is sent without you, except automatic follow-ups if you turn them on.
 - **Follow-ups:** in Settings choose Ask me first, or Send automatically. Automatic sends only happen in business hours, never above the daily limit, only for conversations marked Follow up, and stop when they reply.
-- **LinkedIn comments:** LinkedIn emails you about comments on the company page. They appear under the LinkedIn filter in the Inbox. Paste a comment on the LinkedIn comments tab to get three reply options. You post the reply yourself on LinkedIn.
+- **LinkedIn:** LinkedIn emails the page admin about comments, replies, mentions and reactions on the company page. Turn those notifications on for the page and send them to the connected mailbox. They appear on the LinkedIn tab, newest first, with a link to open each one. Choose Write 3 replies for reply options, copy one, post it on LinkedIn yourself, then Mark as replied. Likes and reactions have their own list.
 
 Follow-up checks run every 30 minutes, so AutoSMM Lite has to be open for them to run.
 
