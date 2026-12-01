@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.1/AutoSMM-Lite-Setup-1.1.1-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.1/AutoSMM-Lite-1.1.1-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.1.1/AutoSMM-Lite-1.1.1-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.0/AutoSMM-Lite-Setup-1.2.0-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.0/AutoSMM-Lite-1.2.0-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.0/AutoSMM-Lite-1.2.0-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -60,6 +60,12 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.2.0: Update from inside the app
+
+- New Check for updates button in the footer. It finds the newest version, downloads it, checks the file is genuine and starts the installer.
+- The update notice now has an Update now button, and the app looks for updates every time it opens.
+- On Mac the download opens so you can drag the app into Applications. The portable Windows version saves the new file to Downloads.
+
 ### 1.1.1: A LinkedIn tab in Outreach
 
 - New LinkedIn tab in Outreach. It turns LinkedIn's notification emails into a list of comments, replies, mentions and reactions on the company page.
@@ -72,10 +78,6 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - Follow-ups can wait for your approval or send automatically within limits you set. A reply from them stops the chain.
 - Paste a LinkedIn comment and get three reply options. LinkedIn comment notifications show up under their own filter.
 - Outreach is protected by its own passcode and runs only on your computer.
-
-### 1.0.3: A new logo
-
-- New logo: a post card with a green dot, in black, white and TheInterviews green.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
