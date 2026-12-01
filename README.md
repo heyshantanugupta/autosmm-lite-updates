@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.3/AutoSMM-Lite-Setup-1.2.3-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.3/AutoSMM-Lite-1.2.3-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.3/AutoSMM-Lite-1.2.3-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.0/AutoSMM-Lite-Setup-1.3.0-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.0/AutoSMM-Lite-1.3.0-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.0/AutoSMM-Lite-1.3.0-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -60,6 +60,12 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.3.0: Passcode is now your choice
+
+- The first time you open Outreach you can set a passcode or continue without one.
+- Outreach Settings has a new Passcode card: change your passcode, turn it off, or turn it on later.
+- Sign out only shows when a passcode is set.
+
 ### 1.2.3: Roomier layout and a colorful Outreach
 
 - The app now uses the full width of your window instead of a centered column, on a big screen as well as a small one.
@@ -71,12 +77,6 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - New Check for updates button in the footer. It finds the newest version, downloads it, checks the file is genuine and starts the installer.
 - The update notice now has an Update now button, and the app looks for updates every time it opens.
 - On Mac the download opens so you can drag the app into Applications. The portable Windows version saves the new file to Downloads.
-
-### 1.1.1: A LinkedIn tab in Outreach
-
-- New LinkedIn tab in Outreach. It turns LinkedIn's notification emails into a list of comments, replies, mentions and reactions on the company page.
-- Write three reply options for any comment, open it on LinkedIn in one click, and mark it replied so nothing is missed.
-- Likes and reactions have their own list. Pasting a comment that did not arrive by email still works.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
