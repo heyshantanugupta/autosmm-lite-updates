@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.2/AutoSMM-Lite-Setup-1.2.2-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.2/AutoSMM-Lite-1.2.2-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.2/AutoSMM-Lite-1.2.2-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.3/AutoSMM-Lite-Setup-1.2.3-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.3/AutoSMM-Lite-1.2.3-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.2.3/AutoSMM-Lite-1.2.3-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -60,6 +60,12 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.2.3: Roomier layout and a colorful Outreach
+
+- The app now uses the full width of your window instead of a centered column, on a big screen as well as a small one.
+- Outreach has a new look: colored section tabs, softer cards, clearer spacing and gradient buttons that match the rest of the app.
+- The footer now links to GitHub only.
+
 ### 1.2.0: Update from inside the app
 
 - New Check for updates button in the footer. It finds the newest version, downloads it, checks the file is genuine and starts the installer.
@@ -71,13 +77,6 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - New LinkedIn tab in Outreach. It turns LinkedIn's notification emails into a list of comments, replies, mentions and reactions on the company page.
 - Write three reply options for any comment, open it on LinkedIn in one click, and mark it replied so nothing is missed.
 - Likes and reactions have their own list. Pasting a comment that did not arrive by email still works.
-
-### 1.1.0: Outreach: mailbox, email drafts and follow-ups
-
-- New Outreach section at the top of the app, next to Social posts. It tracks the company Google mailbox, shows who needs a reply, and drafts replies, first emails and follow-ups for you to approve.
-- Follow-ups can wait for your approval or send automatically within limits you set. A reply from them stops the chain.
-- Paste a LinkedIn comment and get three reply options. LinkedIn comment notifications show up under their own filter.
-- Outreach is protected by its own passcode and runs only on your computer.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
