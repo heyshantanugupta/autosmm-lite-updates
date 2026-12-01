@@ -83,4 +83,8 @@ Every release page lists its changes too, and the app shows them in its footer u
 
 ## Updates
 
-The app checks this page once a day. When a newer version is out, it shows a notice with a link here. It never installs anything by itself.
+Open AutoSMM Lite and choose **Check for updates** in the footer. It finds the newest version, downloads it, checks it and starts the installer. The app also looks each time it opens.
+
+## License
+
+Copyright 2026 Shantanu Gupta. All rights reserved. AutoSMM Lite is proprietary software built for TheInterviews.ai. It is not open source and is not offered for general use. See the [LICENSE](LICENSE) file.
