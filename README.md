@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.4/AutoSMM-Lite-Setup-1.3.4-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.4/AutoSMM-Lite-1.3.4-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.4/AutoSMM-Lite-1.3.4-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.5/AutoSMM-Lite-Setup-1.3.5-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.5/AutoSMM-Lite-1.3.5-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.5/AutoSMM-Lite-1.3.5-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -76,6 +76,10 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - One AI model and key for the whole app, set once in Settings and used by both Social posts and Outreach.
 - Settings has three tabs: App and AI, Mailbox and Outreach. The mailbox shows in the header for both sections.
 - Runs as a web app too: `npm run web` starts everything on your own computer, with the same features as the desktop app.
+- New contact form in Outreach, and a LinkedIn tab in Settings with two ways to connect: through email, or the LinkedIn app when it is approved.
+- Small "i" help bubbles next to fields, titles and tabs that say what to do.
+- Mailbox form can read Google's JSON file, so nothing needs copying by hand.
+- No more empty scroll area in Outreach.
 
 ### 1.3.1: License and a Version section in Settings
 
