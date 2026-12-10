@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.6/AutoSMM-Lite-Setup-1.3.6-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.6/AutoSMM-Lite-1.3.6-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.6/AutoSMM-Lite-1.3.6-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.7/AutoSMM-Lite-Setup-1.3.7-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.7/AutoSMM-Lite-1.3.7-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.7/AutoSMM-Lite-1.3.7-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -60,6 +60,10 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.3.7: Bug fixes and improvements
+
+- Bug fixes and improvements.
+
 ### 1.3.6: Contacts, LinkedIn tab and help bubbles
 
 - Every window has a round X button in the top right as well as Esc, and What's new opens on top of Settings.
@@ -86,12 +90,6 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - One AI model and key for the whole app, set once in Settings and used by both Social posts and Outreach.
 - Settings has three tabs: App and AI, Mailbox and Outreach. The mailbox shows in the header for both sections.
 - Runs as a web app too: `npm run web` starts everything on your own computer, with the same features as the desktop app.
-
-### 1.3.1: License and a Version section in Settings
-
-- AutoSMM Lite is now under its own proprietary license, built for TheInterviews.ai. The MIT license is gone, and the footer links to the new license.
-- Settings has a new Version section with your version number, What's new, and Check for updates.
-- The footer is simpler: version, who it was designed for and built by, and the license.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
