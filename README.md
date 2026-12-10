@@ -27,9 +27,9 @@ A social media agent for TheInterviews.ai. Tell it about the product once, and i
 
 ## Download
 
-- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.5/AutoSMM-Lite-Setup-1.3.5-windows-x64.exe)
-- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.5/AutoSMM-Lite-1.3.5-mac-arm64.dmg)
-- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.5/AutoSMM-Lite-1.3.5-mac-x64.dmg)
+- [Windows installer](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.6/AutoSMM-Lite-Setup-1.3.6-windows-x64.exe)
+- [Mac, Apple chip (M1 or newer)](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.6/AutoSMM-Lite-1.3.6-mac-arm64.dmg)
+- [Mac, Intel chip](https://github.com/heyshantanugupta/autosmm-lite-updates/releases/download/v1.3.6/AutoSMM-Lite-1.3.6-mac-x64.dmg)
 
 All versions are on the [Releases page](https://github.com/heyshantanugupta/autosmm-lite-updates/releases).
 
@@ -60,6 +60,16 @@ Your key stays on your computer and is only sent to the model provider you pick.
 ## What's new
 
 <!-- whats-new:start -->
+### 1.3.6: Contacts, LinkedIn tab and help bubbles
+
+- Every window has a round X button in the top right as well as Esc, and What's new opens on top of Settings.
+- Short pages no longer show an empty scroll area, and the background tint is stronger.
+- New contact form in Outreach, and a LinkedIn tab in Settings with two ways to connect: through email, or the LinkedIn app when it is approved.
+- Small "i" help bubbles next to fields, titles and tabs that say what to do.
+- Mailbox form can read Google's JSON file, so nothing needs copying by hand.
+- No more empty scroll area in Outreach.
+- Checking for updates always asks for a fresh copy, so a new version shows up right away.
+
 ### 1.3.2: Better drafts and a roomier layout
 
 - Outreach emails, replies, follow-ups and LinkedIn comment replies are now written to a stricter brief, with guidance for common situations such as price questions, fairness questions and polite no's.
@@ -76,22 +86,12 @@ Your key stays on your computer and is only sent to the model provider you pick.
 - One AI model and key for the whole app, set once in Settings and used by both Social posts and Outreach.
 - Settings has three tabs: App and AI, Mailbox and Outreach. The mailbox shows in the header for both sections.
 - Runs as a web app too: `npm run web` starts everything on your own computer, with the same features as the desktop app.
-- New contact form in Outreach, and a LinkedIn tab in Settings with two ways to connect: through email, or the LinkedIn app when it is approved.
-- Small "i" help bubbles next to fields, titles and tabs that say what to do.
-- Mailbox form can read Google's JSON file, so nothing needs copying by hand.
-- No more empty scroll area in Outreach.
 
 ### 1.3.1: License and a Version section in Settings
 
 - AutoSMM Lite is now under its own proprietary license, built for TheInterviews.ai. The MIT license is gone, and the footer links to the new license.
 - Settings has a new Version section with your version number, What's new, and Check for updates.
 - The footer is simpler: version, who it was designed for and built by, and the license.
-
-### 1.3.0: Passcode is now your choice
-
-- The first time you open Outreach you can set a passcode or continue without one.
-- Outreach Settings has a new Passcode card: change your passcode, turn it off, or turn it on later.
-- Sign out only shows when a passcode is set.
 <!-- whats-new:end -->
 
 Every release page lists its changes too, and the app shows them in its footer under "What's new".
